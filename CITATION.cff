@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the lab for its interactive exercises and cite each underlying publication by its DOI."
+message: "Please cite the lab for the interactive cases and the underlying papers by their DOIs."
 type: software
 title: On Human Modeling Interactive Research Lab
-version: "1.0.0"
+version: "2.0.0"
 date-released: "2026-12-31"
 authors:
   - family-names: Cary
@@ -11,13 +11,15 @@ authors:
     website: "https://www.alexandracary.com/"
 repository-code: "https://github.com/carya-cmd/on-human-modeling"
 url: "https://carya-cmd.github.io/on-human-modeling/"
-abstract: "Six interactive exercises in human oversight, AI agent evaluation, evidence, data integrity, concurrent commitments and source independence, with a searchable catalogue of Alexandra Cary’s research."
+abstract: "Six interactive research cases pair fictional decisions with documentary evidence, counterexamples, adjustable models and reusable teaching exercises. Includes a searchable catalogue of Alexandra Cary’s research."
 keywords:
-  - human oversight
-  - AI governance
   - AI agents
-  - evidence
+  - human oversight
   - human-computer interaction
-  - decision making
+  - AI governance
+  - productivity
   - data integrity
-  - software requirements
+  - decision making
+  - source independence
+  - research methods
+  - case studies

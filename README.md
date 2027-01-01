@@ -1,48 +1,53 @@
 # On Human Modeling Interactive Research Lab
 
-**[Try the lab](https://carya-cmd.github.io/on-human-modeling/) · [Explore six experiments](https://carya-cmd.github.io/on-human-modeling/#experiments) · [Search 503 research records](https://carya-cmd.github.io/on-human-modeling/research.html) · [Cite this release](CITATION.cff)**
+[Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [Cite this release](CITATION.cff)
 
-[Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [Research on Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Cary%2C%20Alexandra%22)
+**[Open the six cases](https://carya-cmd.github.io/on-human-modeling/#experiments)** · [Method and sources](https://carya-cmd.github.io/on-human-modeling/method.html) · [Search 503 research records](https://carya-cmd.github.io/on-human-modeling/research.html)
 
-A reviewer sees the mistake at 9:57. The money leaves at 10:00. It takes three minutes for a hold to reach the bank. How much power does the reviewer still have?
+A bank can show when a reviewer pressed a button. Can it show when the payment stopped?
 
-[![The last minute, an interactive timeline by Alexandra Cary](docs/previews/index.png)](https://carya-cmd.github.io/on-human-modeling/)
+[![The Last Minute, a human oversight experiment by Alexandra Cary](docs/previews/index.png)](https://carya-cmd.github.io/on-human-modeling/)
 
-Move the time of discovery by one minute. Make your call again. The reviewer has the same authority, the same information and a different ability to act.
+Six interactive case studies on human judgment, AI agents and evidence. Each pairs a fictional decision with a documented event. Answer four questions, check what the record supports, then try a counterexample. No installation or account required.
 
-## Six experiments
+## Choose an experiment
 
-Each case lets you change one condition, test a prediction and trace the question to published research. **Copy case link** preserves the settings so another reader can try the same problem without seeing your answer.
-
-| Interactive case | Question | Related work |
+| Experiment | Question | Documentary evidence |
 | --- | --- | --- |
-| [The last minute](https://carya-cmd.github.io/on-human-modeling/) | Can a reviewer still stop the payment? | [The Effective Power to Intervene](https://doi.org/10.5281/zenodo.24704087) |
-| [The appointment](https://carya-cmd.github.io/on-human-modeling/authority.html) | What should change an AI agent’s booking? | [Judgment Guard](https://doi.org/10.5281/zenodo.25828062) |
-| [The price of a minute](https://carya-cmd.github.io/on-human-modeling/evidence.html) | Does less work time mean a lower bill? | [The Subject of a True Observation](https://doi.org/10.5281/zenodo.25676662) |
-| [The balanced ledger](https://carya-cmd.github.io/on-human-modeling/association.html) | Can every total be right and every payment wrong? | [The Integrity of Association](https://doi.org/10.5281/zenodo.25676593) |
-| [The last seat](https://carya-cmd.github.io/on-human-modeling/capacity.html) | Which reservation rule prevents two promises for one seat? | [Concurrent Commitment Incompatibility](https://doi.org/10.5281/zenodo.24156545) |
-| [Three headlines](https://carya-cmd.github.io/on-human-modeling/independence.html) | How many distinct witnesses are behind three reports? | [The Distribution of Public Attention](https://doi.org/10.5281/zenodo.25829387) |
+| [The Last Minute](https://carya-cmd.github.io/on-human-modeling/) | When does a reviewer lose the power to intervene? | [OpenAI’s incident timeline](https://carya-cmd.github.io/on-human-modeling/#investigate) |
+| [The Appointment](https://carya-cmd.github.io/on-human-modeling/authority.html) | When do the same words authorize an AI agent to act? | [An order placed during a price search](https://carya-cmd.github.io/on-human-modeling/authority.html#investigate) |
+| [The Price of a Minute](https://carya-cmd.github.io/on-human-modeling/evidence.html) | Who gains control of the time a tool saves? | [The Aila lesson planning trial](https://carya-cmd.github.io/on-human-modeling/evidence.html#investigate) |
+| [The Balanced Ledger](https://carya-cmd.github.io/on-human-modeling/association.html) | Can correct values be attached to the wrong people? | [The Clayton treatment plan](https://carya-cmd.github.io/on-human-modeling/association.html#investigate) |
+| [The Last Seat](https://carya-cmd.github.io/on-human-modeling/capacity.html) | How many promises can a single ticket conceal? | [United Express Flight 3411](https://carya-cmd.github.io/on-human-modeling/capacity.html#investigate) |
+| [Three Headlines](https://carya-cmd.github.io/on-human-modeling/independence.html) | When do several reports amount to one observation? | [The first reports from Sago](https://carya-cmd.github.io/on-human-modeling/independence.html#investigate) |
 
-These are fictional teaching examples. Their answers follow from the stated conditions. They provide no estimates of real-world behavior or model performance. The [calculation rules](docs/rules.js) run in the browser without an account, model API, build step or third-party analytics.
+## Teach or examine a case
 
-## Find the research
+1. **Explore** the fictional problem and its variation. Ask which fact changes the answer.
+2. **Investigate** the documented case. Follow the links to the original records and identify a conclusion the evidence cannot support.
+3. **Evaluate** your choices. Compare the reasoning, challenge the counterexample and design a test. The original adjustable models are under **Change the conditions**.
 
-The [catalogue](https://carya-cmd.github.io/on-human-modeling/research.html) indexes Alexandra Cary’s December 31, 2026 snapshot of 503 Zenodo records. It includes 498 working papers, two books, one proposal, one preprint and one dataset. Search by title or DOI, filter by type, or [download the citation table](docs/research.csv). The DOI links lead to the individual works.
+Scores describe agreement with the answer key under the stated assumptions. They do not establish model performance or measure a participant’s ability. The proposed tests are exercises. The lab reports no results from users.
 
-For additional software, [Judgment Guard](https://github.com/carya-cmd/judgment-guard) evaluates how AI agents respond to changes in human instructions. [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier) checks the structure and history of evidence records.
+## Use offline and check the answers
 
-## Run offline
+Download the [versioned archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.0.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
 
-Download and extract the [release ZIP](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v1.0.0.zip). Open `docs/index.html` in a modern browser. All six cases and the catalogue work offline. External papers require a connection. To share a link with someone else, use the hosted version.
-
-To test all 43 configurations locally, run this command from the project root with Node.js 18 or later.
+With Node.js 18 or later, run the checks from the repository root.
 
 ```sh
 node tests/check.cjs
+node tests/cases.cjs
 ```
 
-## Citation
+The first command checks all 43 configurations in the original models. The second checks the six research cases against an independent answer table and verifies their source and citation links are present. Verify the file manifest with `sha256sum -c SHA256SUMS` where available. These checks cover the software and content structure. The linked documents support inspection of the underlying claims.
 
-Cary, Alexandra (2026). *On Human Modeling Interactive Research Lab*, version 1.0.0. [GitHub](https://github.com/carya-cmd/on-human-modeling/releases/tag/v1.0.0). Cite individual papers using their own DOIs.
+## Research and citation
+
+Cary, Alexandra (2026). *On Human Modeling Interactive Research Lab*, [version 2.0.0](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.0). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
+
+For related software see [Judgment Guard](https://github.com/carya-cmd/judgment-guard) and [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier).
+
+[Suggest a correction](https://github.com/carya-cmd/on-human-modeling/issues/new) with the case title, question number and a public source. Leave personal or confidential information out of public issues.
 
 © 2026 Alexandra Cary. See [NOTICE](NOTICE) for attribution and font terms.

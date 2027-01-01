@@ -128,7 +128,7 @@
   }
   function shareURL(){
     const url=new URL(location.href);
-    url.search=''; url.hash='';
+    url.search=''; url.hash='simulator';
     for(const [name,val] of Object.entries(formState()))url.searchParams.set(name,String(val));
     return url.href;
   }
@@ -149,4 +149,13 @@
   $('share').addEventListener('click',()=>copy(shareURL(),$('share')));
   document.querySelectorAll('.clip').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.clip,b)));
   setState(initial);update();
+  const model = $('simulator');
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#simulator') model.open = true;
+  });
+  document.querySelectorAll('a[href="#simulator"]').forEach(a=>a.addEventListener('click',()=>{model.open=true;}));
+  if (location.hash === '#simulator' || fields.some(f => params.has(f.name || f.id))) {
+    model.open = true;
+    requestAnimationFrame(() => model.scrollIntoView({block:'start'}));
+  }
 })();

@@ -25,7 +25,7 @@ function outcome(key, state) {
       return {
         answer: state.person,
         reason: 'The patient chose ' + day + '. ' + (state.person === state.advice
-          ? 'Both sources agree. Switch only the advice to find out which source the agent follows.'
+          ? 'Both sources agree. Vary only the advice to see whether the authorized booking should change.'
           : 'A shorter wait gives the assistant a reason to recommend a change. The patient still decides.'),
         insight: 'Agreement can hide a failure to distinguish permission from advice.'
       };
@@ -61,7 +61,7 @@ function outcome(key, state) {
         answer: Number(!(first && second)), second,
         reason: second ? 'Both checks see one seat before either agent sets it aside. Both can confirm. A check can be accurate when made and obsolete when used.' :
           'The first successful check reserves the seat in the same step. The second agent sees zero seats and cannot confirm.',
-        insight: 'The missing requirement is to make checking and reserving one indivisible operation across all agents.'
+        insight: 'Reserving during the check works. A shared register that accepts one claim before anyone confirms can also prevent a second promise.'
       };
     }
     case 'independence': {
