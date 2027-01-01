@@ -4,7 +4,7 @@
 
 [![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
-[Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [Cite this release](CITATION.cff)
+[Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497) · [Cite this release](CITATION.cff)
 
 **[Download the 20-page PDF workbook](https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf)** · **[Open the six cases](https://carya-cmd.github.io/on-human-modeling/#experiments)** · [Method and sources](https://carya-cmd.github.io/on-human-modeling/method.html) · [Search 503 research records](https://carya-cmd.github.io/on-human-modeling/research.html)
 

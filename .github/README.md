@@ -71,6 +71,7 @@ For a correction, give the case, question and public source. Omit personal or co
 <p align="center">
   <strong><a href="https://www.alexandracary.com/">Alexandra Cary</a></strong> &nbsp; · &nbsp;
   <a href="https://orcid.org/0009-0008-2399-5510">ORCID</a> &nbsp; · &nbsp;
+  <a href="https://openalex.org/authors/A5159573497">OpenAlex</a> &nbsp; · &nbsp;
   <a href="https://www.alexandracary.com/papers">On Human Modeling</a> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Research profile (PDF)</a>
 </p>
