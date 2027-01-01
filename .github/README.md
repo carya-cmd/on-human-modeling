@@ -8,6 +8,10 @@
   <a href="https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
 </p>
 
+**[The Matrix of Relations](https://carya-cmd.github.io/on-human-modeling/matrix/)** is the foundational framework for the *On Human Modeling* research program. [Recut a film scene](https://carya-cmd.github.io/on-human-modeling/matrix/first-application.html), [try a question in eight fields](https://carya-cmd.github.io/on-human-modeling/matrix/#fields) or [use the fillable worksheet](https://carya-cmd.github.io/on-human-modeling/matrix/Matrix_of_Relations_A_First_Application.pdf). The six Lab experiments below explore what people can do under different conditions.
+
+The [Matrix of Relations dataset](https://doi.org/10.5281/zenodo.24225361) is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **Commercial use of the Matrix dataset requires separate permission from [Alexandra Cary](https://www.alexandracary.com/#contact).**
+
 **Try it in 30 seconds** · [Move the clock](https://carya-cmd.github.io/on-human-modeling/#simulator) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v2.0.1](https://github.com/carya-cmd/on-human-modeling/blob/v2.0.1/CITATION.cff)
 
 Move the warning from 9:57 to 9:56. Does the hold arrive before release?

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Matrix of Relations · A framework for intelligence and inquiry | Alexandra Cary</title>
+<meta name="author" content="Alexandra Cary">
+<meta name="description" content="Apply Alexandra Cary’s Matrix of Relations to a question in your field. Try a film edit, compare eight cases and cite the entry you used.">
+<link rel="canonical" href="https://carya-cmd.github.io/on-human-modeling/matrix/">
+<meta property="og:url" content="https://carya-cmd.github.io/on-human-modeling/matrix/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Matrix of Relations · Alexandra Cary">
+<meta property="og:description" content="Who finds the key first? Recut a scene, then try the Matrix in eight fields from education to artificial intelligence.">
+<meta property="og:image" content="https://carya-cmd.github.io/on-human-modeling/share/github-research-profile.png">
+<meta property="og:image:alt" content="The Matrix of Relations · Intelligence, inquiry and creative discovery · Alexandra Cary">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../folio.css">
+<link rel="stylesheet" href="../type.css">
+<style>
+@font-face{font-family:Display;src:url(../fonts/libre-caslon-display.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#251d18;--red:#781e30;--paper:#faf6ed;--rule:#beae9c;--sans:Archivo,Arial,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Caslon,Georgia,serif}
+main,header,footer{width:min(91%,1050px);margin:auto}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid #184eb6;outline-offset:4px}
+p{margin:.72em 0}h1,h2,h3{font:400 clamp(2.6rem,6vw,4.15rem)/1.04 Display,Georgia,serif;margin:.22em 0 .32em;text-wrap:balance}
+h1{font-size:clamp(3.2rem,9.7vw,7.2rem);letter-spacing:-.022em;margin:.18em auto}
+header,footer,nav,.actions,.links{display:flex;align-items:baseline;gap:12px 23px;flex-wrap:wrap}
+header,footer{justify-content:space-between;margin-block:24px;border-top:4px double var(--red);padding-top:14px}
+header,footer,.label,.source,.links,.actions,.start,.small{font:500 .9rem/1.55 var(--sans)}
+.label{color:var(--red);letter-spacing:.115em;text-transform:uppercase;font-weight:600;font-size:.79rem}
+.label a,header a,footer a{text-decoration:none}
+header a:hover,footer a:hover{text-decoration:underline}
+.hero{text-align:center;padding:clamp(1.5rem,4vw,3rem) 0 2.6rem}
+.hero p{max-width:780px;margin:.9em auto 0;font-size:clamp(1.06rem,2.1vw,1.29rem);line-height:1.56;text-wrap:pretty}
+.hero .links{justify-content:center;margin-top:1.4em}
+.lead,.transfer{border-block:1px solid var(--rule);padding:clamp(1.4rem,3vw,2.2rem) 0;display:grid;grid-template-columns:.92fr 1.08fr;gap:5%;align-items:center}
+.lead h2,.transfer h2{font-size:clamp(2.4rem,4.2vw,3.25rem)}
+.film{display:grid;grid-template-columns:repeat(2,1fr);padding:0;list-style:none;gap:14px;margin:0}
+.film li{font:500 .85rem/1.45 var(--sans);text-align:center}
+.film svg{display:block;width:100%;border:1px solid var(--ink);margin-bottom:5px}
+.film .key svg{background:#FCE6A0}
+.frames{color:var(--ink);text-decoration:none}
+.actions{align-items:center;margin-top:1.3em;gap:14px 20px}
+.primary{display:inline-block;background:var(--red);padding:.8em 1.25em;text-decoration:none;color:var(--paper);font-weight:600}
+.primary:hover{background:#4e1020}
+section{scroll-margin-top:1rem}
+#fields{margin:3.7rem auto}
+#fields>p{max-width:43em;margin-bottom:1.7em}
+details{border-top:1px solid var(--rule);scroll-margin-top:.7rem}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{display:grid;grid-template-columns:31% 1fr auto;align-items:center;cursor:pointer;gap:.4rem 1rem;padding:1.12rem .25rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font:400 1.55rem/1 var(--sans);color:var(--red)}
+summary:hover .question,details[open] .question{color:var(--red)}
+details[open] summary:after{content:'−'}
+.question{font-size:clamp(1.1rem,2.3vw,1.4rem);line-height:1.4}
+.num{color:#775d4a;display:inline-block;width:2.6em}
+.case{margin:0 4% 1.6em calc(31% + 1.25rem);max-width:37em}
+.case p:first-child{margin-top:0}
+.case em{color:var(--red)}
+.start{display:inline-block;margin:.55em 0;font-weight:600}
+.transfer{align-items:start;margin-bottom:3em}
+.transfer ol{margin:0;padding-left:1.4rem}
+.transfer li{padding:0 0 .7rem .3rem}
+.transfer li::marker{color:var(--red);font-style:italic}
+#cite{max-width:47em;margin:0 auto 3em;overflow-wrap:anywhere}
+#rights{padding:1.2rem 1.5rem;border-left:3px solid var(--red);background:#f2eadb;margin:1.5em 0;font:500 .97rem/1.6 var(--sans)}
+#rights p:last-child{margin-bottom:0}
+#cite .links{margin-top:1.7rem}
+@media(max-width:800px){
+body{font-size:16px}main,header,footer{width:89%}header,nav,footer{gap:9px 16px}
+.lead,.transfer{display:flex;flex-direction:column;gap:1em;align-items:stretch}.frames{max-width:31rem;width:100%;margin:.45rem auto}
+summary{grid-template-columns:1fr auto;gap:.4rem .6rem}summary:after{grid-column:2;grid-row:1/3}.question{grid-area:2/1}.case{margin:0 .3rem 1.15rem}
+.hero .links{gap:.6rem 1rem}#fields{margin:2.3rem 0}.film{gap:9px}.film li{font-size:.8rem}#rights{padding:1rem}
+}
+@media print{body{background:white;font-size:11pt}header,footer,nav,.start{display:none}.hero{padding:.3em 0 1em}h1{font-size:46pt}details,.lead,#rights{break-inside:avoid}summary:after{display:none}#fields{margin:1em auto}.case{margin:0 0 1rem}summary{display:block}.question{margin-left:1em}a{color:inherit}}
+</style></head><body>
+<header><a class="label" href="../github-research-profile.html">On Human Modeling</a>
+<nav aria-label="Guide"><a href="#fields">Eight fields</a><a href="#apply">Your own case</a><a href="#cite">Cite</a><a href="#rights">Commercial use</a></nav></header>
+<main>
+<div class="hero"><div class="label">Alexandra Cary</div>
+<h1>The Matrix of Relations</h1>
+<p>The Matrix of Relations is a foundational framework for studying intelligence. What can we learn to notice? How does that change what we can ask, imagine and do?</p>
+<div class="links"><a href="https://www.alexandracary.com/relational-mechanism-framework.html">Browse 361 entries</a><a href="https://doi.org/10.5281/zenodo.24225361">Matrix dataset</a><a href="https://doi.org/10.5281/zenodo.24539344">Foundations paper</a></div>
+</div>
+<section class="lead"><div><div class="label">A first application &nbsp; / &nbsp; L4.11</div>
+<h2>Who finds the key first?</h2>
+<p>Lena pulls open an empty drawer. Someone is coming up the stairs. The key is taped under the table.</p>
+<p>A film editor can let the audience find the key before Lena does. Move one shot. When the footsteps begin, what are you waiting to find out?</p>
+<div class="actions"><a class="primary" href="first-application.html">Recut the scene →</a><a href="Matrix_of_Relations_A_First_Application.pdf">Fillable PDF · 2 pages</a></div>
+</div><a class="frames" href="first-application.html" aria-label="Try the film exercise with these four shots"><ol class="film"><li class="drawer"><svg aria-hidden="true" viewBox="0 0 126 62"><g fill="none" stroke="#161513" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M19 44V12H107V43"/><path d="M23 17H103V37H23Z" fill="#161513"/><path d="M35 22H91L104 37V51H22V37Z" fill="#F6F1E4"/><path d="M22 37H104M32 34L38 25H88L95 34ZM38 25V34M88 25V34"/><rect x="53" y="41" width="20" height="5" rx="2.5" fill="#6B1436"/></g></svg>Empty drawer</li><li class="steps"><svg aria-hidden="true" viewBox="0 0 126 62"><g fill="none" stroke="#161513" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M13 51H38V40H60V29H82V18H107V7M13 55H42V44H64V33H86V22H111V7"/><path d="M28 7L37 20L33 27L47 32Q51 39 40 37L27 32L20 25L24 18L15 7" fill="#F6F1E4"/><path d="M24 18L37 20L33 27L47 32Q51 39 40 37L27 32L20 25Z" fill="#161513"/><path d="M53 34L58 35M50 29L53 26M55 38L58 40" stroke="#6B1436" stroke-width="2"/></g></svg>Footsteps</li><li class="look"><svg aria-hidden="true" viewBox="0 0 126 62"><g fill="none" stroke="#161513" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M59 14H117V19H59ZM67 19V55H72V19M108 19V55H113V19M9 55H119"/><path d="M18 54Q18 39 32 35L35 41L29 54M33 40L43 50L55 52M27 48L38 54H51" fill="#F6F1E4"/><circle cx="38" cy="30" r="10"/><path d="M47 26Q41 29 38 24Q40 32 29 36L23 39L27 27Q34 12 47 26Z" fill="#161513"/><circle cx="43" cy="29" r="1.1" fill="#161513"/><path d="M50 29L102 23" stroke="#1647C8" stroke-dasharray="2.5 3" stroke-width="1.2"/></g></svg>Lena bends down</li><li class="key"><svg aria-hidden="true" viewBox="0 0 126 62"><g fill="none" stroke="#161513" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"><path d="M0 7H126M0 14H126"/><g transform="translate(0,1) rotate(-5 65 31)"><path d="M48 30H95V43H90V36H84V42H79V36H48A12 12 0 1 1 48 30Z" fill="#FECF1F"/><circle cx="35" cy="33" r="4" fill="#FCE6A0"/><path d="M53 20L66 17L75 45L62 48Z" fill="#F6F1E4"/><path d="M57 22L63 20M61 27L65 26M66 43L71 42" stroke-width=".8"/></g></g></svg>Key under table</li></ol></a></section>
+<section id="fields"><div class="label">Eight fields of inquiry</div>
+<h2>What can you ask now?</h2>
+<p>Choose a case. Each starts with a distinction from one Matrix entry. Follow the link to its paper, or try the question yourself. These are fictional examples.</p>
+<details id="film">
+<summary><span class="label"><span class="num">01</span>Creative discovery</span><span class="question">Who finds the key first?</span></summary>
+<div class="case"><p>A script says Lena finds a key. The editor can show it to the audience before Lena sees it. Which question do the footsteps on the stairs now raise?</p><p><em>Try it.</em> Move one shot. Keep every line and sound. Ask viewers what they are waiting to find out.</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24204279">L4.11 · Formation of New Questions Through Added Distinctions</a></p>
+<a class="start" href="first-application.html?field=film#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="science">
+<summary><span class="label"><span class="num">02</span>Science</span><span class="question">Why did the star dim?</span></summary>
+<div class="case"><p>A telescope records less light. A passing planet and a dark region on the rotating star could each leave a dip in the record.</p><p><em>Try it.</em> Sketch the next observation each account leads you to expect. Where would their predictions differ?</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24089206">L1.08 · Underdetermination of Causes by Compatible Traces</a></p>
+<a class="start" href="first-application.html?field=science#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="education">
+<summary><span class="label"><span class="num">03</span>Education</span><span class="question">What can the student see now?</span></summary>
+<div class="case"><p>A student has drawn the same face for a month. The latest drawing is more faithful. Did the student learn that face or acquire an eye for proportion?</p><p><em>Try it.</em> Offer an unfamiliar portrait. Record which relationships the student notices without a prompt.</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24295254">L2.27 · Practice-Dependent Development of Discernment</a></p>
+<a class="start" href="first-application.html?field=education#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="law">
+<summary><span class="label"><span class="num">04</span>Law</span><span class="question">What survives a reversal?</span></summary>
+<div class="case"><p>An archive records a judgment. A later court reverses it. A history of the case and an account of its present standing now have different jobs.</p><p><em>Try it.</em> Write one sentence about what happened and another about what remains in force. Identify the record each sentence needs.</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24246283">L5.08 · Revision of Present Standing Without Erasure of Historical Occurrence</a></p>
+<a class="start" href="first-application.html?field=law#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="economics">
+<summary><span class="label"><span class="num">05</span>Economics</span><span class="question">What does a ten-day delay cost?</span></summary>
+<div class="case"><p>Two shops wait ten extra days for the same payment. One misses payroll. The other has cash in reserve.</p><p><em>Try it.</em> Map which obligations fall due in those ten days. Which consequence would disappear if only the due date changed?</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24079704">L2.05 · Unequal Stakes Through Downstream Dependence</a></p>
+<a class="start" href="first-application.html?field=economics#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="institutions">
+<summary><span class="label"><span class="num">06</span>Institutional design</span><span class="question">Who reopens the decision?</span></summary>
+<div class="case"><p>A credit bureau corrects a file. The lender already declined the loan. Who can tell whether the correction reached the decision?</p><p><em>Try it.</em> Trace the correction to a person able to reopen the case. Identify what would show that reconsideration occurred.</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24261238">L6.17 · Answerability for Reopening a Settled Condition</a></p>
+<a class="start" href="first-application.html?field=institutions#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="relationships">
+<summary><span class="label"><span class="num">07</span>Human relationships</span><span class="question">When did a favor become an expectation?</span></summary>
+<div class="case"><p>A friend has driven someone home every Friday. One Friday the friend is away. One person remembers a routine. The other remembers a promise.</p><p><em>Try it.</em> Describe the occasions separately from anything the two people agreed to. What evidence could distinguish the accounts?</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24085255">L2.18 · Conversion of Repeated Reliance Into Claimed Obligation</a></p>
+<a class="start" href="first-application.html?field=relationships#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+<details id="ai">
+<summary><span class="label"><span class="num">08</span>Artificial intelligence</span><span class="question">Which train could never win?</span></summary>
+<div class="case"><p>A travel assistant ranks the routes it found correctly. Its search excluded every journey involving a change of train.</p><p><em>Try it.</em> Keep the ranking rule fixed and admit one transfer. Does a previously invisible route now finish first?</p>
+<p class="source"><a href="https://doi.org/10.5281/zenodo.24095377">L4.07 · Candidate Exclusion Before Answer Selection</a></p>
+<a class="start" href="first-application.html?field=ai#your-case">Work through this case <span aria-hidden="true">→</span></a></div></details>
+</section>
+<section class="transfer" id="apply"><div><div class="label">Independent application</div>
+<h2>Bring your own question.</h2>
+<p>Choose a public or fictional case you know well. Write down what you would have tried before consulting the Matrix.</p>
+<a class="start" href="first-application.html#your-case">Open the worksheet →</a></div>
+<ol><li>Find two things you have been treating as one. In the film, the script records a single discovery. The audience and Lena can make it at different times.</li>
+<li>Change one condition. Write down the question or creative choice that becomes possible. What would make you reconsider it?</li>
+<li>Try a different case without the prompts. Record what carried over, what failed and what you could already do. A useful example can suggest where the framework deserves a harder test.</li></ol></section>
+<section id="cite"><div class="label">Sources and attribution</div><h2>Cite the Matrix.</h2>
+<p>Cary, A. (2026). <i>On Human Modeling: Matrix of Relations</i> [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.24225361">https://doi.org/10.5281/zenodo.24225361</a></p>
+<p>Identify the entry by code and cite its paper. Describe what you changed, what you observed and where the distinction stopped helping. For the film example, cite <a href="https://doi.org/10.5281/zenodo.24204279">L4.11, Formation of New Questions Through Added Distinctions</a>.</p>
+<div id="rights"><div class="label">Use and permissions</div>
+<p>The Matrix of Relations dataset is licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. For noncommercial reuse, credit Alexandra Cary, link the license and indicate any changes.</p>
+<p><strong>Commercial use of the Matrix dataset requires separate permission from Alexandra Cary.</strong> <a href="https://www.alexandracary.com/#contact">Request commercial permission</a>.</p>
+<p>Each paper and software project retains its own terms.</p></div>
+<div class="links"><a href="https://doi.org/10.5281/zenodo.25134839">The Propagation of Human Inquiry</a><a href="../research.html">Research catalogue</a><a href="../explore.html">19 demonstrations</a></div>
+</section></main>
+<footer><a href="../github-research-profile.html">Alexandra Cary · Research profile</a><a href="../">Interactive Research Lab</a><a href="https://github.com/carya-cmd/on-human-modeling">GitHub</a></footer>
+<script>
+const cases=[...document.querySelectorAll('details')];
+function openCase(){const item=cases.find(c=>'#'+c.id===location.hash);if(item){item.open=true;item.scrollIntoView()}}
+addEventListener('hashchange',openCase);openCase();
+let closed=[];
+addEventListener('beforeprint',()=>{closed=cases.filter(c=>!c.open);closed.forEach(c=>c.open=true)});
+addEventListener('afterprint',()=>closed.forEach(c=>c.open=false));
+</script></body></html>
