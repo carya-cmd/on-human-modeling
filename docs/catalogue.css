@@ -178,3 +178,7 @@
 }
 .catalogue #cat-page { padding: 0 30px 0 10px; min-width: 68px; }
 @media (forced-colors:active) { .catalogue select { appearance:auto; } }
+
+.catalogue .cat-demo{display:block;margin-top:.6rem;color:var(--cat-muted);font: .86rem/1.75 system-ui,sans-serif}
+.catalogue .cat-work .cat-demo a{font:inherit;letter-spacing:normal;color:var(--cat-red);text-decoration:underline;text-underline-offset:.19em}
+.catalogue .cat-work .direct a{font-weight:600}

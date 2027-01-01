@@ -1,0 +1,40 @@
+name: Verify
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out the tested commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Show installed runtime versions
+        run: |
+          node --version
+      - name: Verify release checksums
+        run: sha256sum --check --strict --quiet SHA256SUMS
+      - name: Test all 43 configurations
+        run: node tests/check.cjs
+      - name: Check the six cases against the answer table
+        run: node tests/cases.cjs
+      - name: Verify the PDF workbook, download links and citation metadata
+        run: node tests/workbook.cjs
+      - name: Check the 19 destinations and publication links
+        run: node tests/directory.cjs

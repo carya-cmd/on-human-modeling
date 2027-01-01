@@ -1,5 +1,7 @@
 # On Human Modeling Interactive Research Lab
 
+[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+
 [Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [Cite this release](CITATION.cff)
 
 **[Download the 20-page PDF workbook](https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf)** · **[Open the six cases](https://carya-cmd.github.io/on-human-modeling/#experiments)** · [Method and sources](https://carya-cmd.github.io/on-human-modeling/method.html) · [Search 503 research records](https://carya-cmd.github.io/on-human-modeling/research.html)
@@ -19,6 +21,8 @@ Six interactive case studies on human judgment, AI agents and evidence. Each pai
 Work through the 24 questions in a PDF reader that supports forms or print pages 2 to 13 for a class. Pages 14 to 19 contain the answer key, explanations, counterexamples and proposed tests. Follow the links or scan the QR codes to open the online cases. The online lab scores answers. The PDF leaves space for your notes.
 
 Cary, Alexandra (2026). *[On Human Modeling: Six Interactive Experiments](https://carya-cmd.github.io/on-human-modeling/workbook.html)*. Interactive Research Lab, version 2.0.1.
+
+[Search all 19 demonstrations by question or project](https://carya-cmd.github.io/on-human-modeling/explore.html). The directory spans five projects. This release includes the directory and the six Lab cases. The [workbook](https://carya-cmd.github.io/on-human-modeling/workbook.html) remains the original 2026 edition.
 
 ## Choose an experiment
 
@@ -41,7 +45,7 @@ Scores describe agreement with the answer key under the stated assumptions. They
 
 ## Use offline and check the answers
 
-Download the [versioned archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.1.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
+Download the [versioned archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.2.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
 
 With Node.js 18 or later, run the checks from the repository root.
 
@@ -55,7 +59,7 @@ The first command checks all 43 configurations in the original models. The secon
 
 ## Research and citation
 
-Cary, Alexandra (2026). *On Human Modeling Interactive Research Lab*, [version 2.0.1](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.1). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
+Cary, Alexandra (2027). *On Human Modeling Interactive Research Lab*, [version 2.0.2](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.2). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
 
 For related software see [Judgment Guard](https://github.com/carya-cmd/judgment-guard) and [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier).
 

@@ -68,7 +68,7 @@
   });
   id('print').addEventListener('click', () => window.print());
   id('save').addEventListener('click', () => {
-    const rows = [id('headline').textContent, 'On Human Modeling · Alexandra Cary · v2.0.1',
+    const rows = [id('headline').textContent, 'On Human Modeling · Alexandra Cary · v2.0.2',
       document.querySelector('link[rel=canonical]').href, ''];
     questions.forEach((q,i) => {
       const answer = selected(q);

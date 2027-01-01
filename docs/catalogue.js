@@ -23,7 +23,7 @@
   const records = Array.from(root.querySelectorAll('.cat-records li'), el => {
     const doi = el.querySelector('.cat-doi');
     const title = el.querySelector('a').textContent;
-    const key = normalize(title + ' ' + doi.textContent);
+    const key = normalize(title + " " + doi.textContent + " " + Array.from(el.querySelectorAll(".cat-demo a"), a => a.textContent).join(" "));
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'cat-copy';
@@ -53,7 +53,7 @@
   function display(requestedPage = 1, update = true, move = false) {
     const key = normalize(query.value);
     const words = key ? key.split(/\s+/) : [];
-    const matches = records.filter(record => (!type.value || record.type === type.value)
+    const matches = records.filter(record => (!type.value || (type.value === 'demo' ? record.el.querySelector('.cat-demo.direct') : record.type === type.value))
       && words.every(word => word === 'ai' ? /\bai\b|artificial intelligence/.test(record.key) : record.key.includes(word)));
     const n = matches.length;
     const pages = Math.max(1, Math.ceil(n / size));
