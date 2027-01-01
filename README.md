@@ -2,13 +2,23 @@
 
 [Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [Cite this release](CITATION.cff)
 
-**[Open the six cases](https://carya-cmd.github.io/on-human-modeling/#experiments)** · [Method and sources](https://carya-cmd.github.io/on-human-modeling/method.html) · [Search 503 research records](https://carya-cmd.github.io/on-human-modeling/research.html)
+**[Download the 20-page PDF workbook](https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf)** · **[Open the six cases](https://carya-cmd.github.io/on-human-modeling/#experiments)** · [Method and sources](https://carya-cmd.github.io/on-human-modeling/method.html) · [Search 503 research records](https://carya-cmd.github.io/on-human-modeling/research.html)
 
 A bank can show when a reviewer pressed a button. Can it show when the payment stopped?
 
-[![The Last Minute, a human oversight experiment by Alexandra Cary](docs/previews/index.png)](https://carya-cmd.github.io/on-human-modeling/)
+[Try The Last Minute](https://carya-cmd.github.io/on-human-modeling/)
 
 Six interactive case studies on human judgment, AI agents and evidence. Each pairs a fictional decision with a documented event. Answer four questions, check what the record supports, then try a counterexample. No installation or account required.
+
+## Six interactive experiments · PDF workbook
+
+[![On Human Modeling, a fillable workbook by Alexandra Cary with a page from The Last Minute](docs/previews/workbook.png)](https://carya-cmd.github.io/on-human-modeling/workbook.html)
+
+[**Get the PDF**](https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf) · [Preview and cite the workbook](https://carya-cmd.github.io/on-human-modeling/workbook.html) · [View the file on GitHub](docs/On_Human_Modeling_Six_Interactive_Experiments.pdf)
+
+Work through the 24 questions in a PDF reader that supports forms or print pages 2 to 13 for a class. Pages 14 to 19 contain the answer key, explanations, counterexamples and proposed tests. Follow the links or scan the QR codes to open the online cases. The online lab scores answers. The PDF leaves space for your notes.
+
+Cary, Alexandra (2026). *[On Human Modeling: Six Interactive Experiments](https://carya-cmd.github.io/on-human-modeling/workbook.html)*. Interactive Research Lab, version 2.0.1.
 
 ## Choose an experiment
 
@@ -31,20 +41,21 @@ Scores describe agreement with the answer key under the stated assumptions. They
 
 ## Use offline and check the answers
 
-Download the [versioned archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.0.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
+Download the [versioned archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.1.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
 
 With Node.js 18 or later, run the checks from the repository root.
 
 ```sh
 node tests/check.cjs
 node tests/cases.cjs
+node tests/workbook.cjs
 ```
 
-The first command checks all 43 configurations in the original models. The second checks the six research cases against an independent answer table and verifies their source and citation links are present. Verify the file manifest with `sha256sum -c SHA256SUMS` where available. These checks cover the software and content structure. The linked documents support inspection of the underlying claims.
+The first command checks all 43 configurations in the original models. The second checks the six research cases against an independent answer table and verifies their source and citation links are present. The third verifies the PDF checksum, download links and citation metadata. Verify the file manifest with `sha256sum -c SHA256SUMS` where available. These checks cover the software and content structure. The linked documents support inspection of the underlying claims.
 
 ## Research and citation
 
-Cary, Alexandra (2026). *On Human Modeling Interactive Research Lab*, [version 2.0.0](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.0). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
+Cary, Alexandra (2026). *On Human Modeling Interactive Research Lab*, [version 2.0.1](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.1). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
 
 For related software see [Judgment Guard](https://github.com/carya-cmd/judgment-guard) and [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier).
 

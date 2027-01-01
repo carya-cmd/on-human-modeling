@@ -6,7 +6,7 @@ const {join} = require('node:path');
 const table = [
   // Slug, key, primary paper, documentary source
   ['index', 'BCCB', '24704087', 'openai.com/safety-alignment/'],
-  ['authority', 'CABA', '25793658', 'washingtonpost.com/technology/'],
+  ['authority', 'CABA', '25793658', 'wapo.st/3CBSHuR'],
   ['evidence', 'ACCB', '25205473', 'educationendowmentfoundation.org.uk/'],
   ['association', 'CBBA', '25676593', 'announcements.asx.com.au/'],
   ['capacity', 'CBAC', '24156545', 'dig.abclocal.go.com/'],
