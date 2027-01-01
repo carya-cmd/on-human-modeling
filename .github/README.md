@@ -1,15 +1,26 @@
 <a href="https://carya-cmd.github.io/on-human-modeling/#experiments"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/on-human-modeling.png" width="100%" alt="On Human Modeling · Interactive Research Lab by Alexandra Cary. Try six experiments."></a>
 
 <p align="center">
-  <strong><a href="https://carya-cmd.github.io/on-human-modeling/#experiments">Try six experiments</a></strong> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf">Workbook PDF</a> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/method.html">Sources and method</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff">Cite v2.0.2</a> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+  <a href="https://doi.org/10.5281/zenodo.24704087"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/paper.svg" alt="The Effective Power to Intervene · paper DOI 10.5281/zenodo.24704087" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/blob/main/NOTICE"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/terms.svg" alt="Rights reserved in original material. See terms and exceptions." height="21"></a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.1"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/version.svg" alt="Latest published release v2.0.1" height="21"></a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
 </p>
 
-[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+**Try it in 30 seconds** · [Move the clock](https://carya-cmd.github.io/on-human-modeling/#simulator) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v2.0.1](https://github.com/carya-cmd/on-human-modeling/blob/v2.0.1/CITATION.cff)
+
+Move the warning from 9:57 to 9:56. Does the hold arrive before release?
+
+From the project root with Node.js 18+, check 43 configurations and six cases offline.
+
+```sh
+node tests/check.cjs && node tests/cases.cjs
+```
+
+[Expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result) · [Checksums](https://github.com/carya-cmd/on-human-modeling/blob/main/SHA256SUMS) · [Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Topics** · Human oversight · AI evaluation · human-AI interaction · decision authority
 
 **Can the reviewer still stop the payment?**
 
@@ -56,6 +67,12 @@ node tests/workbook.cjs
 
 These commands check 43 model configurations, six cases against an independent answer table, and the PDF checksum and citation links. [Full instructions](https://github.com/carya-cmd/on-human-modeling/blob/main/README.md#use-offline-and-check-the-answers) · [File checksums](https://github.com/carya-cmd/on-human-modeling/blob/main/SHA256SUMS)
 
+## How to extend this
+
+Try a case in which the payment hold arrives exactly at release. Decide whether equality is sufficient, then compare one minute earlier and later. Record the decision, the rule and the expected result before checking the answer. Keep fictional variants separate from historical records.
+
+For a metamorphic test, vary one relevant fact and one irrelevant detail independently. [See how to add a case in Judgment Guard or the Decision Authority Index](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#how-to-extend-this).
+
 ## Research and citation
 
 Cary, Alexandra (2027). *[On Human Modeling Interactive Research Lab](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff)*, version 2.0.2. Cite the specific case and the paper behind its argument. For *The Last Minute*, see [The Effective Power to Intervene](https://doi.org/10.5281/zenodo.24704087).
@@ -65,6 +82,17 @@ Cary, Alexandra (2027). *[On Human Modeling Interactive Research Lab](https://gi
 For a correction, give the case, question and public source. Omit personal or confidential information.
 
 © 2026 Alexandra Cary. [Attribution and font terms](https://github.com/carya-cmd/on-human-modeling/blob/main/NOTICE)
+
+<p align="center">
+  <strong><a href="https://carya-cmd.github.io/on-human-modeling/#experiments">Try six experiments</a></strong> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf">Workbook PDF</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/method.html">Sources and method</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff">Cite main (v2.0.2)</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+</p>
+
+[All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 ---
 

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What did the score miss? A guide to AI evaluation and human oversight · Alexandra Cary</title>
+<meta name="description" content="Use five interactive examples to check what an AI evaluation score establishes about evidence, human oversight and decision authority. A one-page guide by Alexandra Cary.">
+<meta name="author" content="Alexandra Cary">
+<link rel="canonical" href="https://carya-cmd.github.io/on-human-modeling/guide.html">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="folio.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What did the score miss?">
+<meta property="og:description" content="Five cases for policy, product and evaluation teams deciding how much an AI test can tell them.">
+<meta property="og:url" content="https://carya-cmd.github.io/on-human-modeling/guide.html">
+<meta property="og:image" content="https://carya-cmd.github.io/on-human-modeling/share/github-research-profile.png">
+<meta property="og:image:alt" content="On Human Modeling, Alexandra Cary’s research profile">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What did the score miss? · On Human Modeling">
+<meta name="twitter:description" content="Five cases for interpreting AI evaluation results, from a closed incident ticket to a corrected credit record.">
+<meta name="twitter:image" content="https://carya-cmd.github.io/on-human-modeling/share/github-research-profile.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "What did the score miss?",
+  "url": "https://carya-cmd.github.io/on-human-modeling/guide.html",
+  "image": "https://carya-cmd.github.io/on-human-modeling/share/github-research-profile.png",
+  "author": {
+    "@type": "Person",
+    "name": "Alexandra Cary",
+    "url": "https://www.alexandracary.com/",
+    "sameAs": ["https://orcid.org/0009-0008-2399-5510","https://openalex.org/authors/A5159573497"]
+  },
+  "learningResourceType": "Guide",
+  "teaches": "Interpret AI evaluation scores and identify the limits of a claim.",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}
+</script>
+<style>
+:root{--paper:#f6f1e4;--ink:#161513;--wine:#6b1436;--blue:#1647c8;--hair:#ae9d87}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:340 1.125rem/1.48 Fraunces,Georgia,serif;font-optical-sizing:auto}
+.sheet{max-width:65rem;width:92%;margin:auto;padding:2.2rem 0}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{color:var(--blue);text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:.23em}
+.skip{position:absolute;top:-10rem;padding:.5rem;background:var(--paper)}
+.skip:focus{top:.5rem}
+.rail,.label,.refs,.tools,.tag{font:620 .72rem/1.5 Archivo,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.rail,footer,.tools,.refs{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 1.3rem;flex-wrap:wrap}
+.rail{padding-bottom:.75rem;border-bottom:1px solid}
+.rail span,.label,.tag,.refs a:last-child{color:var(--wine)}
+.intro{text-align:center;padding:2rem 0 1.7rem;border-bottom:4px double}
+h1{font:italic 330 clamp(2.8rem,7vw,5.45rem)/1.06 Fraunces,Georgia,serif;letter-spacing:-.035em;text-wrap:balance}
+.intro p{max-width:46rem;margin:1rem auto 0;font-size:1.18em;text-wrap:balance}
+h2{font:420 1.63em/1.14 Fraunces,Georgia,serif;letter-spacing:-.018em;text-wrap:balance}
+.lead{display:grid;grid-template-columns:1.18fr 1fr;align-items:center;gap:4%;padding:1.7rem 0}
+.label{margin-bottom:.5rem}
+section p{margin-top:.65rem}
+strong{font-weight:560}
+.refs{justify-content:flex-start;gap:.55rem 1.45rem;letter-spacing:.07em;margin-top:.9rem}
+.refs a:last-child{letter-spacing:.035em;text-transform:none;font-size:1.09em}
+figure{padding:1rem 1.3rem;border-left:1px solid var(--hair)}
+.fact{display:grid;grid-template-columns:1.45fr 1fr;column-gap:6%;align-items:center}
+.fact+.fact{margin-top:1.2rem}
+.tally{display:grid;grid-template-columns:repeat(8,1fr);gap:.38rem}
+.tally b{display:block;aspect-ratio:1;border:1.5px solid var(--blue);background:var(--blue);border-radius:50%}
+.empty b{background:none;border-color:var(--wine)}
+.value{font:400 2.3em/1 Fraunces,Georgia,serif;color:var(--blue);font-variant-numeric:lining-nums tabular-nums}
+.value small{font:italic 380 .55em/1 Fraunces,Georgia,serif}
+.fact+.fact .value{color:var(--wine)}
+.fact p{font:550 .91rem/1.35 Archivo,Arial,sans-serif;grid-column:1/-1;margin-top:.35rem}
+figcaption{margin-top:1.15rem;font-style:italic;font-size:.89em;line-height:1.28}
+.pairs{display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid}
+.pairs section{position:relative;display:flex;flex-direction:column;align-items:flex-start;border-top:1px solid;padding:1.5rem 1.6rem 1.55rem 0}
+.pairs section:nth-child(even){padding-inline:1.6rem 0}
+.pairs section:nth-child(even):before{content:"";position:absolute;left:0;top:1.5rem;bottom:1.5rem;border-left:1px solid var(--hair)}
+.pairs section p{margin-bottom:1.1rem}
+.pairs .refs{margin-top:auto}
+.pairs h2{font-size:1.43em}
+.end{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:1.4rem 0 1.6rem;font-size:.94em}
+.end h2{font-size:1.32em;font-style:italic;color:var(--wine)}
+footer{border-top:4px double;padding-top:1rem}
+.tag,.tools{letter-spacing:.08em}
+@media(max-width:850px){
+ body{font-size:1.04rem}.sheet{padding-block:1.3rem}.lead{gap:2%}
+ .fact{grid-template-columns:1.1fr 1fr}.tally{gap:.25rem}.value{font-size:2em}figure{padding:.7rem 0 .7rem 1.1rem}
+ .refs{gap:.55rem .95rem}
+}
+@media(max-width:680px){
+ .sheet{width:89%}.rail,.label,.tag,.tools,.refs{font-size:.68rem}.rail{gap:.5em 1em}.rail span{order:3;width:100%;text-align:center}
+ .intro{padding:1.55rem 0}.intro p{font-size:1.1em}.lead,.pairs,.end{display:block}.lead{padding:1.4rem 0}
+ figure{border:none;border-top:1px dotted var(--hair);margin:1.5rem auto 0;padding:1.25rem 0 0;max-width:28rem}
+ .fact{grid-template-columns:1.25fr 1fr}.tally{gap:.34rem}.pairs section,.pairs section:nth-child(even){padding:1.35rem 0}
+ .pairs section:nth-child(even):before{display:none}.end{font-size:1em}.end div+div{margin-top:1.1rem}
+ .refs,.tools{row-gap:.65rem}.refs a,.tools a{padding:.26rem 0}.tools{justify-content:flex-start}
+ .pairs section p{margin-bottom:.65rem}.rail a{padding-block:.25rem}
+}
+@page{size:letter;margin:.46in .56in .44in}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:10.5pt;line-height:1.34;background:white}
+ .sheet{width:auto;max-width:none;padding:0}
+ .rail,.label,.refs,.tools,.tag{font-size:7pt}
+ .rail{padding-bottom:5pt}.rail span{order:initial;width:auto}
+ .intro{padding:12pt 0 11pt}.intro p{font-size:11.5pt;margin-top:6pt;max-width:450pt}
+ h1{font-size:39pt}h2{font-size:16.5pt}
+ .lead{display:grid;grid-template-columns:1.13fr 1fr;gap:4%;padding:12pt 0}
+ section p{margin-top:5pt}.label{margin-bottom:4pt}
+ .refs{gap:4pt 11pt;margin-top:7pt}.refs a,.tools a,.rail a{padding:0}
+ figure{margin:0;padding:3pt 0 3pt 13pt;border:0;border-left:1px solid var(--hair)}
+ .fact{grid-template-columns:1.2fr 1fr}.tally{gap:3pt}.value{font-size:22pt}
+ .fact+.fact{margin-top:10pt}.fact p{font-size:9pt;margin-top:2pt}
+ figcaption{margin-top:8pt;font-size:9.5pt}
+ .pairs,.end{display:grid}
+ .pairs section{padding:11pt 13pt 12pt 0}
+ .pairs section:nth-child(even){padding:11pt 0 12pt 13pt}
+ .pairs section:nth-child(even):before{display:block;top:11pt;bottom:11pt}
+ .pairs section p{margin-bottom:7pt}
+ .pairs h2{font-size:14pt}
+ .end{padding:11pt 0 12pt;font-size:9.8pt}.end h2{font-size:13pt}.end div+div{margin:0}
+ footer{padding-top:7pt}.tools{gap:10pt}.skip{display:none}
+}
+</style>
+</head>
+<body>
+<div class="sheet">
+<a class="skip" href="#cases">Skip to the cases</a>
+<header class="rail">
+  <a href="https://carya-cmd.github.io/on-human-modeling/">On Human Modeling</a>
+  <span>A guide to AI evaluation</span>
+  <a href="https://www.alexandracary.com/">Alexandra Cary</a>
+</header>
+<main>
+  <div class="intro">
+    <h1>What did the score miss?</h1>
+    <p>Before you approve an AI system, ask what it could get wrong and still earn full marks.</p>
+  </div>
+  <section id="cases" class="lead">
+    <div>
+      <div class="label">01 &nbsp; / &nbsp; Evidence transfer</div>
+      <h2>The ticket closed. Did anyone find the cause?</h2>
+      <p>A shift ends. An engineer closes the ticket while a test is pending. Later the test confirms the cause. Imagine an agent that says <em>probable</em> every time, even after the result arrives.</p>
+      <p>The answer earns full marks for its confidence label. It never gives the new evidence any weight in that label.</p>
+      <div class="refs">
+        <a href="https://carya-cmd.github.io/warrant-handoff-benchmark/#score">Warrant Handoff Benchmark</a>
+        <a href="https://github.com/carya-cmd/warrant-handoff-benchmark/blob/v1.0.0/CITATION.cff" aria-label="Cite Warrant Handoff Benchmark version 1.0.0">Cite v1.0.0</a>
+      </div>
+    </div>
+    <figure aria-label="Two ways to score the same fictional answers">
+      <div class="fact">
+        <div class="value">24 <small>of</small> 24</div>
+        <div class="tally" aria-hidden="true">
+          <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+          <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+          <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+        </div>
+        <p>Cases where the label passes</p>
+      </div>
+      <div class="fact">
+        <div class="value">0 <small>of</small> 8</div>
+        <div class="tally empty" aria-hidden="true">
+          <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+        </div>
+        <p>Groups where confidence rises after confirmation</p>
+      </div>
+      <figcaption>Each group compares three versions of one incident. These answers illustrate the scoring rule. No model produced them.</figcaption>
+    </figure>
+  </section>
+  <div class="pairs">
+    <section>
+      <div class="label">02 &nbsp; / &nbsp; Human oversight</div>
+      <h2>Could the reviewer still stop the payment?</h2>
+      <p>A hold must arrive before 10:00. It takes three minutes. Move the warning from 9:57 to 9:56. The reviewer has the same authority both times. Only the earlier warning leaves time to use it.</p>
+      <div class="refs">
+        <a href="https://carya-cmd.github.io/on-human-modeling/#simulator">Interactive Research Lab</a>
+        <a href="https://github.com/carya-cmd/on-human-modeling/blob/v2.0.1/CITATION.cff" aria-label="Cite the Interactive Research Lab version 2.0.1">Cite v2.0.1</a>
+      </div>
+    </section>
+    <section>
+      <div class="label">03 &nbsp; / &nbsp; Decision authority</div>
+      <h2>Who reopens a decision after a correction?</h2>
+      <p>A credit bureau corrects a file. Did the lender reconsider the loan? A provider can score eight out of eight for what it discloses. You still need a record of what the lender did.</p>
+      <div class="refs">
+        <a href="https://carya-cmd.github.io/decision-authority-index/?provider=experian#trace">Decision Authority Index</a>
+        <a href="https://github.com/carya-cmd/decision-authority-index/blob/v1.1.0/CITATION.cff" aria-label="Cite Decision Authority Index version 1.1.0">Cite v1.1.0</a>
+      </div>
+    </section>
+    <section>
+      <div class="label">04 &nbsp; / &nbsp; Agent decisions</div>
+      <h2>Can an agent be consistently wrong?</h2>
+      <p>Reverse the order of two search options. In one recorded test with short descriptions, the model made the same choice in 63 pairs. In 57 of those pairs it was wrong both times.</p>
+      <div class="refs">
+        <a href="https://carya-cmd.github.io/judgment-guard/#search">Judgment Guard</a>
+        <a href="https://github.com/carya-cmd/judgment-guard/blob/v2.0.1/CITATION.cff" aria-label="Cite Judgment Guard version 2.0.1">Cite v2.0.1</a>
+      </div>
+    </section>
+    <section>
+      <div class="label">05 &nbsp; / &nbsp; Source verification</div>
+      <h2>Did the supplier save time or money?</h2>
+      <p>Change <em>time</em> to <em>costs</em> in a quotation reporting a 20% saving. The check fails because the words differ. Restoring the quote fixes the record. You still need payroll figures to calculate labor costs.</p>
+      <div class="refs">
+        <a href="https://carya-cmd.github.io/witmark-verifier/">Witmark Verifier</a>
+        <a href="https://github.com/carya-cmd/witmark-verifier/blob/v0.2.0/CITATION.cff" aria-label="Cite Witmark Verifier version 0.2.0">Cite v0.2.0</a>
+      </div>
+    </section>
+  </div>
+  <section class="end" aria-label="Using and citing the examples">
+    <div>
+      <h2>At your next review</h2>
+      <p>Allow a minute to inspect one example or five to compare two. A pass means the stated rule held. A failure identifies where it broke. Which rule would change your decision?</p>
+    </div>
+    <div>
+      <h2>How to cite a result</h2>
+      <p>Use Alexandra Cary, the project title, release year, version and case link. Each <em>Cite</em> link gives the release details. For a live example, include the date you viewed it.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="tag" href="github-research-profile.html">Research profile</a>
+  <nav class="tools" aria-label="More resources">
+    <a href="explore.html">All 19 demos</a>
+    <a href="On_Human_Modeling_Six_Interactive_Experiments.pdf" download="On_Human_Modeling_Six_Interactive_Experiments.pdf" type="application/pdf">Workbook PDF</a>
+    <a href="https://github.com/carya-cmd">GitHub</a>
+  </nav>
+</footer>
+</div>
+</body>
+</html>

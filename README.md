@@ -2,7 +2,27 @@
 
 [![On Human Modeling · Interactive Research Lab by Alexandra Cary](.github/on-human-modeling.png)](https://carya-cmd.github.io/on-human-modeling/github-research-profile.html)
 
-[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24704087"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/paper.svg" alt="The Effective Power to Intervene · paper DOI 10.5281/zenodo.24704087" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/blob/main/NOTICE"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/terms.svg" alt="Rights reserved in original material. See terms and exceptions." height="21"></a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.1"><img src="https://raw.githubusercontent.com/carya-cmd/on-human-modeling/main/.github/badges/version.svg" alt="Latest published release v2.0.1" height="21"></a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
+</p>
+
+**Try it in 30 seconds** · [Move the clock](https://carya-cmd.github.io/on-human-modeling/#simulator) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v2.0.1](https://github.com/carya-cmd/on-human-modeling/blob/v2.0.1/CITATION.cff)
+
+Move the warning from 9:57 to 9:56. Does the hold arrive before release?
+
+From the project root with Node.js 18+, check 43 configurations and six cases offline.
+
+```sh
+node tests/check.cjs && node tests/cases.cjs
+```
+
+[Expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result) · [Checksums](https://github.com/carya-cmd/on-human-modeling/blob/main/SHA256SUMS) · [Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Topics** · Human oversight · AI evaluation · human-AI interaction · decision authority
 
 [Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497) · [Cite this release](CITATION.cff)
 
@@ -59,12 +79,24 @@ node tests/workbook.cjs
 
 The first command checks all 43 configurations in the original models. The second checks the six research cases against an independent answer table and verifies their source and citation links are present. The third verifies the PDF checksum, download links and citation metadata. Verify the file manifest with `sha256sum -c SHA256SUMS` where available. These checks cover the software and content structure. The linked documents support inspection of the underlying claims.
 
+## How to extend this
+
+Try a case in which the payment hold arrives exactly at release. Decide whether equality is sufficient, then compare one minute earlier and later. Record the decision, the rule and the expected result before checking the answer. Keep fictional variants separate from historical records.
+
+For a metamorphic test, vary one relevant fact and one irrelevant detail independently. [See how to add a case in Judgment Guard or the Decision Authority Index](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#how-to-extend-this).
+
 ## Research and citation
 
 Cary, Alexandra (2027). *On Human Modeling Interactive Research Lab*, [version 2.0.2](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
+
+For the payment case, see [The Effective Power to Intervene](https://doi.org/10.5281/zenodo.24704087).
 
 For related software see [Judgment Guard](https://github.com/carya-cmd/judgment-guard) and [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier).
 
 [Suggest a correction](https://github.com/carya-cmd/on-human-modeling/issues/new) with the case title, question number and a public source. Leave personal or confidential information out of public issues.
 
 © 2026 Alexandra Cary. See [NOTICE](NOTICE) for attribution and font terms.
+
+---
+
+[All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
