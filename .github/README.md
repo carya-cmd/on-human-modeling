@@ -13,6 +13,8 @@ At 9:57 a reviewer sees the wrong account number and orders a hold. It takes thr
 
 The *On Human Modeling Interactive Research Lab* pairs six fictional decisions with documented events. Each experiment asks four questions about human oversight, AI agents or the evidence behind a decision. You can try every case in a browser without an account.
 
+[Explore all 19 interactive demos and experiments](https://carya-cmd.github.io/on-human-modeling/explore.html) across the five research projects. Search by question, subject or project.
+
 ## Choose an experiment
 
 | Experiment | Question | Documentary evidence |
