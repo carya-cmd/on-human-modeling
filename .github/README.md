@@ -4,10 +4,12 @@
   <strong><a href="https://carya-cmd.github.io/on-human-modeling/#experiments">Try six experiments</a></strong> &nbsp; · &nbsp;
   <a href="https://carya-cmd.github.io/on-human-modeling/On_Human_Modeling_Six_Interactive_Experiments.pdf">Workbook PDF</a> &nbsp; · &nbsp;
   <a href="https://carya-cmd.github.io/on-human-modeling/method.html">Sources and method</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff">Cite v2.0.2</a>
+  <a href="https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff">Cite v2.0.2</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
 </p>
 
-[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 **Can the reviewer still stop the payment?**
 
@@ -44,7 +46,7 @@ The score measures agreement with the key under the stated assumptions. It canno
 
 ## Use offline and check the answers
 
-[Download v2.0.2](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.2.zip), extract the ZIP and open `docs/index.html`. Scoring and the catalogue work offline. External sources require a connection. From the extracted folder, use Node.js 18 or later.
+[Download source](https://github.com/carya-cmd/on-human-modeling/archive/refs/heads/main.zip), extract the ZIP and open `docs/index.html`. Scoring and the catalogue work offline. External sources require a connection. From the extracted folder, use Node.js 18 or later.
 
 ```sh
 node tests/check.cjs
@@ -56,7 +58,7 @@ These commands check 43 model configurations, six cases against an independent a
 
 ## Research and citation
 
-Cary, Alexandra (2027). *[On Human Modeling Interactive Research Lab](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.2)*, version 2.0.2. Cite the specific case and the paper behind its argument. For *The Last Minute*, see [The Effective Power to Intervene](https://doi.org/10.5281/zenodo.24704087).
+Cary, Alexandra (2027). *[On Human Modeling Interactive Research Lab](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff)*, version 2.0.2. Cite the specific case and the paper behind its argument. For *The Last Minute*, see [The Effective Power to Intervene](https://doi.org/10.5281/zenodo.24704087).
 
 [Search 503 Zenodo records](https://carya-cmd.github.io/on-human-modeling/research.html) · [Catalogue CSV, December 31, 2026](https://github.com/carya-cmd/on-human-modeling/blob/main/docs/research.csv) · [Suggest a correction](https://github.com/carya-cmd/on-human-modeling/issues/new)
 

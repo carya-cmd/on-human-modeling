@@ -1,6 +1,8 @@
 # On Human Modeling Interactive Research Lab
 
-[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![On Human Modeling · Interactive Research Lab by Alexandra Cary](.github/on-human-modeling.png)](https://carya-cmd.github.io/on-human-modeling/github-research-profile.html)
+
+[![Verify on-human-modeling](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/on-human-modeling/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://carya-cmd.github.io/on-human-modeling/method.html) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 [Alexandra Cary](https://www.alexandracary.com/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [Cite this release](CITATION.cff)
 
@@ -45,7 +47,7 @@ Scores describe agreement with the answer key under the stated assumptions. They
 
 ## Use offline and check the answers
 
-Download the [versioned archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/tags/v2.0.2.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
+Download the [source archive](https://github.com/carya-cmd/on-human-modeling/archive/refs/heads/main.zip), extract it and open [docs/index.html](docs/index.html) in your browser. Cases, scoring, notes and the catalogue work offline. Following the source links requires a connection. The app uses no analytics or external model services. Notes are saved only when you choose to download them.
 
 With Node.js 18 or later, run the checks from the repository root.
 
@@ -59,7 +61,7 @@ The first command checks all 43 configurations in the original models. The secon
 
 ## Research and citation
 
-Cary, Alexandra (2027). *On Human Modeling Interactive Research Lab*, [version 2.0.2](https://github.com/carya-cmd/on-human-modeling/releases/tag/v2.0.2). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
+Cary, Alexandra (2027). *On Human Modeling Interactive Research Lab*, [version 2.0.2](https://github.com/carya-cmd/on-human-modeling/blob/main/CITATION.cff). Each case has a copyable citation. For an argument, cite the underlying paper by DOI. The [catalogue snapshot](https://carya-cmd.github.io/on-human-modeling/research.html) and [CSV](docs/research.csv) cover 503 Zenodo records as of December 31, 2026.
 
 For related software see [Judgment Guard](https://github.com/carya-cmd/judgment-guard) and [Witmark Verifier](https://github.com/carya-cmd/witmark-verifier).
 
